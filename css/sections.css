@@ -390,3 +390,25 @@
   .piliers { grid-template-columns: 1fr; }
   .piliers .pilier, .piliers .pilier:last-child { grid-column: span 1; }
 }
+
+/* ---- Badges des écoles dans formation.log ---- */
+.log__ecole { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.ecole-logo {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 40px; height: 40px;
+  border-radius: 10px;
+  font-family: var(--font-mono);
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: -.02em;
+  border: 1px solid currentColor;
+  background: color-mix(in srgb, currentColor 12%, transparent);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.ecole-logo img { width: 100%; height: 100%; object-fit: contain; border-radius: 9px; background: #fff; padding: 3px; }
+.log__ligne:hover .ecole-logo { transform: scale(1.08) rotate(-4deg); box-shadow: 0 0 18px color-mix(in srgb, currentColor 45%, transparent); }
+.ecole-logo--inphb { color: #3DFF8A; }
+.ecole-logo--x { color: #82AAFF; font-size: 1.05rem; }
+.ecole-logo--ensea { color: #FEBC2E; font-size: .56rem; }
