@@ -412,3 +412,21 @@
 .ecole-logo--inphb { color: #3DFF8A; }
 .ecole-logo--x { color: #82AAFF; font-size: 1.05rem; }
 .ecole-logo--ensea { color: #FEBC2E; font-size: .56rem; }
+
+/* ---- Bloc "formation" sous le pipeline status (hero) ---- */
+.hero-formation {
+  width: clamp(260px, 30vw, 400px);
+  padding: 14px 18px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--bordure-2);
+  background: #0A100C;
+  text-align: left;
+}
+.hero-formation .pipeline__cmd { font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--texte-pale); margin-bottom: 10px; }
+.hero-formation__ecoles { display: flex; gap: 8px; margin-bottom: 12px; }
+.hero-formation__ecoles .ecole-logo { width: 46px; height: 34px; }
+.hero-formation p { margin: 0 0 8px; font-size: var(--fs-sm); line-height: 1.6; color: var(--texte-doux); }
+.hero-formation p:last-child { margin-bottom: 0; }
+.hero-formation strong { color: var(--texte); }
+.hero-formation__vert { color: #3DFF8A; font-weight: 600; }
+@media (max-width: 600px) { .hero-formation { width: min(100%, 340px); } }
