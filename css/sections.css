@@ -376,3 +376,17 @@
   .badges { grid-template-columns: 1fr; }
   .terminal__corps { height: 280px; font-size: .8rem; }
 }
+
+/* ---- 5 piliers : 3 cartes en haut, 2 plus larges en dessous ---- */
+.piliers { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.piliers .pilier { grid-column: span 2; }
+.piliers .pilier:nth-child(n+4) { grid-column: span 3; }
+@media (max-width: 1080px) {
+  .piliers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .piliers .pilier, .piliers .pilier:nth-child(n+4) { grid-column: span 1; }
+  .piliers .pilier:last-child { grid-column: span 2; }
+}
+@media (max-width: 600px) {
+  .piliers { grid-template-columns: 1fr; }
+  .piliers .pilier, .piliers .pilier:last-child { grid-column: span 1; }
+}
