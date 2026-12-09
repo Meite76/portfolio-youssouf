@@ -19,14 +19,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/variables.css?v=15">
-  <link rel="stylesheet" href="css/base.css?v=15">
-  <link rel="stylesheet" href="css/layout.css?v=15">
-  <link rel="stylesheet" href="css/components.css?v=15">
-  <link rel="stylesheet" href="css/animations.css?v=15">
-  <link rel="stylesheet" href="css/effets.css?v=15">
-  <link rel="stylesheet" href="css/datalab.css?v=15">
-  <link rel="stylesheet" href="css/sections.css?v=15">
+  <link rel="stylesheet" href="css/variables.css?v=17">
+  <link rel="stylesheet" href="css/base.css?v=17">
+  <link rel="stylesheet" href="css/layout.css?v=17">
+  <link rel="stylesheet" href="css/components.css?v=17">
+  <link rel="stylesheet" href="css/animations.css?v=17">
+  <link rel="stylesheet" href="css/effets.css?v=17">
+  <link rel="stylesheet" href="css/datalab.css?v=17">
+  <link rel="stylesheet" href="css/sections.css?v=17">
 
   <!-- Sécurité : si le JS plante, on débloque quand même le défilement après 6 s -->
   <script>
@@ -147,8 +147,8 @@
           </div>
           <div class="hero-formation">
             <div class="pipeline__cmd">$ cat formation.md</div>
-            <div class="hero-formation__ecoles" aria-hidden="true">
-              <span class="ecole-logo ecole-logo--inphb">INP-HB</span><span class="ecole-logo ecole-logo--ensea">ENSEA</span><span class="ecole-logo ecole-logo--x">X</span>
+            <div class="hero-formation__ecoles">
+              <span class="ecole-logo ecole-logo--img"><img src="assets/img/ecoles/inphb.png" alt="Logo INP-HB" loading="lazy"></span><span class="ecole-logo ecole-logo--img"><img src="assets/img/ecoles/ensea.png" alt="Logo ENSEA" loading="lazy"></span><span class="ecole-logo ecole-logo--img"><img src="assets/img/ecoles/polytechnique.png" alt="Logo École polytechnique" loading="lazy"></span>
             </div>
             <p>Diplômé du <strong>Master Data Science, Big Data &amp; IA de l'INP-HB</strong>, en partenariat avec l'<strong>ENSEA</strong> et l'<strong>École polytechnique</strong> (Paris).</p>
             <p>Une formation de haut niveau et très exigeante, dispensée par des professeurs des trois écoles, qui a fait de moi un profil <span class="hero-formation__vert">polyvalent</span>.</p>
@@ -234,9 +234,9 @@
                 <em>formation.log</em>
               </div>
               <div class="log">
-                <div class="log__ligne"><span class="log__statut">[OK]</span><span class="log__ecole"><span class="ecole-logo ecole-logo--inphb" aria-hidden="true">INP-HB</span><span><span class="log__titre">Master Data Science, Big Data &amp; IA</span><span class="log__lieu">INP-HB · IDSI · 09/2024 — 11/2026</span></span></span></div>
-                <div class="log__ligne"><span class="log__statut">[OK]</span><span class="log__ecole"><span class="ecole-logo ecole-logo--x" aria-hidden="true">X</span><span><span class="log__titre">Master Data Science, Big Data &amp; IA</span><span class="log__lieu">École polytechnique (Paris) · IDSI · 09/2024 — 11/2026</span></span></span></div>
-                <div class="log__ligne"><span class="log__statut">[OK]</span><span class="log__ecole"><span class="ecole-logo ecole-logo--ensea" aria-hidden="true">ENSEA</span><span><span class="log__titre">Master Data Science, Big Data &amp; IA</span><span class="log__lieu">ENSEA · IDSI · 09/2024 — 11/2026</span></span></span></div>
+                <div class="log__ligne"><span class="log__statut">[OK]</span><span class="log__ecole"><span class="ecole-logo ecole-logo--img"><img src="assets/img/ecoles/inphb.png" alt="Logo INP-HB" loading="lazy"></span><span><span class="log__titre">Master Data Science, Big Data &amp; IA</span><span class="log__lieu">INP-HB · IDSI · 09/2024 — 11/2026</span></span></span></div>
+                <div class="log__ligne"><span class="log__statut">[OK]</span><span class="log__ecole"><span class="ecole-logo ecole-logo--img"><img src="assets/img/ecoles/polytechnique.png" alt="Logo École polytechnique" loading="lazy"></span><span><span class="log__titre">Master Data Science, Big Data &amp; IA</span><span class="log__lieu">École polytechnique (Paris) · IDSI · 09/2024 — 11/2026</span></span></span></div>
+                <div class="log__ligne"><span class="log__statut">[OK]</span><span class="log__ecole"><span class="ecole-logo ecole-logo--img"><img src="assets/img/ecoles/ensea.png" alt="Logo ENSEA" loading="lazy"></span><span><span class="log__titre">Master Data Science, Big Data &amp; IA</span><span class="log__lieu">ENSEA · IDSI · 09/2024 — 11/2026</span></span></span></div>
                 <div class="log__ligne"><span class="log__statut">[OK]</span><span><span class="log__titre">Data Science · Big Data · IA</span><span class="log__lieu">DataCamp, en ligne · 04/2025 — 04/2026</span></span></div>
                 <div class="log__ligne"><span class="log__statut">[OK]</span><span><span class="log__titre">Master 1 Bases de Données &amp; Génie Logiciel</span><span class="log__lieu">UFHB · 08/2023 — 07/2024</span></span></div>
                 <div class="log__ligne"><span class="log__statut">[OK]</span><span><span class="log__titre">Licence Informatique</span><span class="log__lieu">UNISAT · 01/2020 — 08/2022</span></span></div>
@@ -393,6 +393,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script type="module" src="js/main.js?v=15"></script>
+  <script type="module" src="js/main.js?v=17"></script>
 </body>
 </html>

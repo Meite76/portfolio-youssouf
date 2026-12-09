@@ -430,3 +430,16 @@
 .hero-formation strong { color: var(--texte); }
 .hero-formation__vert { color: #3DFF8A; font-weight: 600; }
 @media (max-width: 600px) { .hero-formation { width: min(100%, 340px); } }
+
+/* ---- Logos officiels des écoles ---- */
+.ecole-logo--img {
+  width: 64px; height: 42px;
+  padding: 4px 6px;
+  border: 0;
+  border-radius: 10px;
+  background: #fff;
+  color: #3DFF8A;
+}
+.ecole-logo--img { overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.ecole-logo--img img { display: block; width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; padding: 0; border-radius: 0; background: none; }
+.hero-formation__ecoles .ecole-logo--img { width: 70px; height: 44px; }
