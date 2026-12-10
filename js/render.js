@@ -6,6 +6,7 @@ import { projets, experiences, competences, bandeau, certifications } from "./co
 const vide = (v) => !v || v === "TODO";
 
 export const nomsCategories = {
+  "bi": "Business Intelligence",
   "data-science": "Data Science",
   "data-eng": "Data Engineering",
   "ia": "Intelligence Artificielle",

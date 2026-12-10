@@ -7,11 +7,71 @@
 // ==========================================================
 
 /* ---------------- PROJETS ----------------
-   categorie : "data-science" | "data-eng" | "ia" | "dev"
+   categorie : "bi" | "data-science" | "data-eng" | "ia" | "dev"
    statut    : "prod" (en production) | "cours" (en cours) | "prix" (primé) | "fini"
    image     : chemin d'une capture (ex. "assets/img/projets/veille.webp") ou "" pour l'emoji
 */
 export const projets = [
+  {
+    titre: "Plateforme BI de pilotage d'un opérateur télécom et Mobile Money",
+    categorie: "bi",
+    statut: "cours",
+    statutTexte: "En cours",
+    emoji: "📡",
+    couleur: "#4FD1C5",
+    image: "",
+    resume:
+      "Mission BI simulée de bout en bout pour une direction commerciale télécom : recueil des besoins, cahier des charges fonctionnel, spécifications détaillées (traitements, données, écrans, sécurité), modèle conceptuel puis schéma en étoile (faits Recharges et Transactions ; dimensions Temps, Abonné, Offre, Zone, Agence), ETL planifié avec Airflow et testé, dashboards Power BI par profil (direction, chefs de zone, commerciaux) avec sécurité par rôle (RLS), cahier de recette, support de formation et procédure de maintenance. Données simulées avec Python (Faker) : environ 50 000 abonnés sur 2 ans.",
+    resultat: "",
+    technos: ["Python", "Faker", "PostgreSQL", "Apache Airflow", "Power BI", "DAX", "RLS", "Docker"],
+    github: "",
+    demo: "",
+  },
+  {
+    titre: "Analyse e-commerce Olist : data warehouse, dashboard et segmentation clients",
+    categorie: "bi",
+    statut: "cours",
+    statutTexte: "En cours",
+    emoji: "📦",
+    couleur: "#4FD1C5",
+    image: "",
+    resume:
+      "Analyse d'environ 100 000 commandes réelles (Brazilian E-Commerce Olist, 9 tables reliées) : entrepôt de données construit à partir des 9 sources, dashboard ventes, délais de livraison et satisfaction, puis segmentation des clients par la méthode RFM (récence, fréquence, montant) avec des recommandations métier pour chaque segment.",
+    resultat: "",
+    technos: ["SQL", "dbt", "PostgreSQL", "Power BI", "Python", "scikit-learn", "RFM"],
+    github: "",
+    demo: "",
+  },
+  {
+    titre: "Observatoire économique de la Côte d'Ivoire et de l'UEMOA",
+    categorie: "bi",
+    statut: "cours",
+    statutTexte: "En cours",
+    emoji: "🌍",
+    couleur: "#4FD1C5",
+    image: "",
+    resume:
+      "Chaîne décisionnelle automatisée qui suit le PIB, l'inflation, la dette et le commerce extérieur des 8 pays de l'UEMOA : collecte par l'API de la Banque mondiale, stockage dans PostgreSQL, mise à jour planifiée avec Airflow et dashboard Power BI publié en ligne, accompagné d'une note d'analyse sur la Côte d'Ivoire.",
+    resultat: "",
+    technos: ["Python", "API Banque mondiale", "PostgreSQL", "Apache Airflow", "Power BI"],
+    github: "",
+    demo: "",
+  },
+  {
+    titre: "Application BI RH : des spécifications à la recette",
+    categorie: "bi",
+    statut: "cours",
+    statutTexte: "En cours",
+    emoji: "🧾",
+    couleur: "#4FD1C5",
+    image: "",
+    resume:
+      "Projet centré sur la méthode, sur de vraies données RH (IBM HR Analytics Attrition, 1 470 employés) : cahier des charges, spécifications fonctionnelles détaillées, maquettes des écrans, dossier de tests de validation, puis prototype de dashboard RH (effectifs, turnover, profils à risque de départ).",
+    resultat: "",
+    technos: ["Cahier des charges", "Spécifications", "Maquettes", "Cas de test", "Power BI", "DAX"],
+    github: "",
+    demo: "",
+  },
   {
     titre: "Moteur de recommandation e-commerce",
     categorie: "data-science",
